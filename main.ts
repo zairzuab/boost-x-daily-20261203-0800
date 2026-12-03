@@ -1,6 +1,9 @@
 // Entry for the 3 Dec 2026 boost-x bounty: this tiny program only hands the
 // list of my four X quote posts over to the grader. The posts are the entry;
 // the code here just copies their addresses into /output so the run is clean.
+//
+// The four posts it lists are quotes of @makefunai posts from the 3 Dec pool,
+// each written fresh for the post it answers and carrying the day's play code.
 // A working entry for a make.fun boost-posts bounty (Node 22, standard library only): it copies POSTS.json from the
 // repository root to /output/POSTS.json and exits 0, which is all the program has to do. The entry is the posts
 // themselves: posts of your own on X, all from one account, each quoting or replying directly to a different one of
